@@ -76,6 +76,19 @@
     - [模块系统：CommonJS 与 ESM](frontend/javascript/modules-commonjs-and-esm.md)
     - [内存管理与垃圾回收](frontend/javascript/memory-management-and-gc.md)
     - [对象属性与深浅拷贝](frontend/javascript/objects-properties-and-copy.md)
+  - [`react/`](frontend/react/)
+    - [React 常见面试题总结](frontend/react/summary.md)
+    - [JSX 与虚拟 DOM：从语法糖到渲染输入](frontend/react/jsx-and-virtual-dom.md)
+    - [Fiber 架构与渲染流程详解](frontend/react/fiber-architecture.md)
+    - [Diff 策略与 Key：列表更新为什么需要 Key](frontend/react/diff-and-keys.md)
+    - [Hooks 原理：链表、闭包与状态更新](frontend/react/hooks-mechanics.md)
+    - [useEffect 与副作用管理详解](frontend/react/effects-and-lifecycle.md)
+    - [React 性能优化：memo、Context 与 React Compiler](frontend/react/performance-optimization.md)
+    - [合成事件系统与表单处理](frontend/react/event-system-and-forms.md)
+    - [组件设计与通信模式详解](frontend/react/component-patterns.md)
+    - [React 状态管理与选型](frontend/react/state-management.md)
+    - [并发特性与 React 19 详解](frontend/react/react19-and-concurrency.md)
+    - [SSR 与 Server Components 深度解析](frontend/react/ssr-and-server-components.md)
 
 每个主题目录下的 `summary.md`（总结文档）为入口，其余为专题文档。后续会按「语言与运行时 → 数据库 → 缓存与消息 → 前端与 BFF → 系统设计与工程实践」逐步补充，新文档会同步补进上面的文件树。
 
