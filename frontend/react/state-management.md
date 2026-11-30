@@ -7,7 +7,7 @@
 
 所属主题：[React 常见面试题总结](summary.md)
 
-本文以 **React 19.3**（2026-09-09 GA，当前最新稳定版）为基线；生态库注明当前主流版本线：Redux Toolkit 2.x（实测 npm latest 2.15.0，2026-11）、react-redux 9.x（9.3.1，要求 React 18+）、Zustand 5.x（5.1.0）、TanStack Query v5（5.108.x）、MobX 7.x 已是当前主线（npm latest 7.1.8；7.x 相对 6.x 的具体变化细节待核，主流资料仍以 6.x 语义描述）。**Jotai 已于 2026 年发布 3.0**（npm latest 3.0.2，ESM-only；存量项目仍大量使用 2.x）——这比常见面试资料说的「Jotai 2.x」更新，注意口径。Recoil 已于 **2025-01-01 被 Meta 归档**（仓库转只读），详见 5.3。`useSyncExternalStore`（React 18 引入）是外部 store 订阅的标准 API，也是本文机制讲解的核心锚点。
+本文以 **React 19.3**（2026-09-09 GA，当前最新稳定版）为基线；生态库注明当前主流版本线：Redux Toolkit 2.x（实测 npm latest 2.16.0，2026-11）、react-redux 9.x（9.3.1，要求 React 18+）、Zustand 5.x（5.1.0）、TanStack Query v5（5.108.x）、MobX 7.x 已是当前主线（npm latest 7.1.8；7.x 相对 6.x 的具体变化细节待核，主流资料仍以 6.x 语义描述）。**Jotai 已于 2026 年发布 3.0**（npm latest 3.0.2，ESM-only；存量项目仍大量使用 2.x）——这比常见面试资料说的「Jotai 2.x」更新，注意口径。Recoil 已于 **2025-01-01 被 Meta 归档**（仓库转只读），详见 5.3。`useSyncExternalStore`（React 18 引入）是外部 store 订阅的标准 API，也是本文机制讲解的核心锚点。
 
 ---
 
@@ -319,7 +319,7 @@ flowchart LR
 **机制**：
 
 1. `<Provider store={store}>` 把 store 实例放进 React Context。store 实例生命周期内引用稳定，Context 的 value 永不变，所以 Provider 这层不引发重渲染。
-2. `useSelector(selector)` 内部基于 `useSyncExternalStore` 建立订阅（v8 起迁移到该 API，v9 起直接用 React 18 内置实现、不再带兼容 shim；官方迁移文档原文：「v8 switched from internal subscription management to React's new useSyncExternalStore hook… React-Redux v9 switches to requiring React 18」）。**每次调用 `useSelector` 都是独立订阅**。
+2. `useSelector(selector)` 内部基于 `useSyncExternalStore` 家族 API 建立订阅（v8 起迁移到该家族；v9 的 `useSelector` 实际调用 `use-sync-external-store/with-selector.js` 的 `useSyncExternalStoreWithSelector`——其内部基于 React 18 内置实现，不再带兼容 shim；官方迁移文档原文：「v8 switched from internal subscription management to React's new useSyncExternalStore hook… React-Redux v9 switches to requiring React 18」）。**每次调用 `useSelector` 都是独立订阅**。
 3. store 变化时订阅回调执行，React 重跑 selector 并做**引用比较**：新结果与旧结果 `===` 不同才重渲染。官方文档原文：「`useSelector()` will do a reference comparison of the previous selector result value and the current result value. If they are different, the component will be forced to re-render」——默认是**严格 `===`**，不是浅比较（这是与 `connect` 的 mapState 用浅比较的历史差异）。
 4. 开发期检查（v8.1+）：`stabilityCheck` 警告「同输入返回不同引用」的 selector，`identityFunctionCheck` 警告 `state => state` 整树订阅——两个都是重渲染事故的常见源头。
 
@@ -334,7 +334,7 @@ flowchart LR
 
 ### 4.4 Redux Toolkit 2.x 与 RTK Query
 
-**结论**：官方文档明确「今天写任何 Redux 逻辑都应该用 Redux Toolkit（RTK），不应再直接用 legacy `redux` 核心包」。RTK 2.x（npm latest 2.15.0）把样板代码压缩到接近 Zustand 的水平。
+**结论**：官方文档明确「今天写任何 Redux 逻辑都应该用 Redux Toolkit（RTK），不应再直接用 legacy `redux` 核心包」。RTK 2.x（npm latest 2.16.0）把样板代码压缩到接近 Zustand 的水平。
 
 ```tsx
 import { configureStore, createSlice, createAsyncThunk } from '@reduxjs/toolkit';

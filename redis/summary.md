@@ -2,7 +2,7 @@
 
 > 一句话概括：Redis 面试考的从来不是"背命令"，而是"你能不能为一个**单线程、纯内存、可持久化**的键值系统说清楚它的**边界在哪、代价是什么、故障时怎么退化**"。
 
-预计阅读时间：大约 60 分钟
+预计阅读时间：大约 65 分钟
 
 本文按面试真实提问顺序组织：基础认知 → 底层结构 → 持久化 → 内存管理 → 高可用 → 缓存治理 → 分布式锁 → 事务与脚本 → 性能排障 → 场景设计 → 快问快答。每题都给出**一句话结论 + 展开要点 + 追问方向**，方便临场组织语言。
 
@@ -41,6 +41,17 @@
 | 文档 | 内容 |
 | --- | --- |
 | [skiplist-and-sorted-set.md](skiplist-and-sorted-set.md) | 跳表的多级索引与随机层高、Redis 7.x `zset` 的 `dict + skiplist` 双结构、`span` 与排名计算，以及与其他排序结构的选型对比 |
+| [data-structures-and-encodings.md](data-structures-and-encodings.md) | redisObject 对象系统、SDS、dict 渐进式 rehash、listpack/quicklist/intset、编码转换阈值与单向性、7.4 HEXPIRE 与 8.0 向量集合 |
+| [event-loop-and-io-threads.md](event-loop-and-io-threads.md) | 事件循环与命令生命周期、RESP 协议、6.0 多线程 IO 与 8.0 新 IO 模型、bio 后台线程、客户端缓冲区 |
+| [persistence-rdb-and-aof.md](persistence-rdb-and-aof.md) | RDB fork+COW、AOF 刷盘与重写、7.0 多部分 AOF、混合持久化、恢复流程与故障案例 |
+| [expiration-and-eviction.md](expiration-and-eviction.md) | 惰性/定期删除、8 种淘汰策略、近似 LRU/LFU 实现、activedefrag、策略选型决策树 |
+| [replication-and-sentinel.md](replication-and-sentinel.md) | PSYNC 与 repl_backlog、无盘复制、哨兵 SDOWN/ODOWN 与 Leader 选举、故障转移、脑裂 |
+| [cluster-and-sharding.md](cluster-and-sharding.md) | 16384 槽与 CRC16、gossip、MOVED/ASK、槽迁移、Cluster 故障转移、限制与架构选型 |
+| [cache-patterns-and-consistency.md](cache-patterns-and-consistency.md) | 穿透/击穿/雪崩、布隆过滤器、Cache Aside 时序、延迟双删、binlog 订阅、CLIENT TRACKING |
+| [transactions-lua-and-functions.md](transactions-lua-and-functions.md) | MULTI/EXEC/WATCH、事务不回滚、Lua 原子性与复制模式、Functions、Pipeline |
+| [stream-and-messaging.md](stream-and-messaging.md) | Stream 消费组/PEL/XAUTOCLAIM、Pub/Sub vs 分片 Pub/Sub、与 Kafka 对比 |
+| [performance-and-troubleshooting.md](performance-and-troubleshooting.md) | 延迟预算模型、slowlog/LATENCY、阻塞清单、大 key/热 key 治理、SCAN 反向二进制迭代 |
+| [scenario-design-cookbook.md](scenario-design-cookbook.md) | 排行榜、限流四算法、延时队列、秒杀分桶、签到/UV、geo 附近的人、分布式 ID |
 
 本文目录：
 
@@ -97,7 +108,7 @@
 | 版本 | 变化 |
 | --- | --- |
 | ≤ 5.x | 完全单线程（命令 + IO 都在主线程）；后台有 bio 线程做 close/aof fsync/lazy free |
-| 6.0 | 引入**多线程 IO**：`io-threads` 默认 1（即关闭），只负责 socket 读写和协议解析，**命令执行仍在主线程**；`io-threads-do-reads` 控制读是否也走多线程（默认 no） |
+| 6.0 | 引入**多线程 IO**：`io-threads` 默认 1（即关闭）；写路径由 IO 线程写回 socket，读路径在 `io-threads-do-reads` 开启时读 socket 并解析首条命令，**命令查找与执行仍在主线程**（querybuf 整体解析下沉是 8.0 模型） |
 | 7.0 | `listpack` 全面替代 `ziplist`；多部分 AOF；Function；分片 Pub/Sub |
 | 7.4 | hash 字段级过期 `HEXPIRE` 系列命令 |
 | 8.0 | 新 IO 线程模型（进一步下沉网络层）、向量集合、内置 JSON/搜索/时序等 |
@@ -173,7 +184,7 @@ flowchart TD
 | 类型 | 紧凑编码 | 转换条件（默认值） | 转换后 |
 | --- | --- | --- | --- |
 | string | int / embstr | 长度 > 44 字节，或内容被修改（如 APPEND） | raw |
-| hash | listpack | `hash-max-listpack-entries 128` 或 `hash-max-listpack-value 64` | hashtable |
+| hash | listpack | `hash-max-listpack-entries 512` 或 `hash-max-listpack-value 64`（512 是 7.4 默认，128 是 zset/set 的口径，别混淆） | hashtable |
 | zset | listpack | `zset-max-listpack-entries 128` 或 `zset-max-listpack-value 64` | skiplist |
 | set（整数） | intset | `set-max-intset-entries 512` | hashtable |
 | set（字符串） | listpack（7.2+） | `set-max-listpack-entries 128`、`value 64` | hashtable |
@@ -334,7 +345,7 @@ Redis 不会为每个 key 起定时器（内存和 CPU 都受不了），而是�
 | 策略 | 触发时机 | 作用 |
 | --- | --- | --- |
 | 惰性删除 | 访问 key 时检查 `expireIfNeeded` | 保证不会返回过期数据 |
-| 定期删除 | 每 100ms（`hz 10`）随机抽 20 个带过期时间的 key，删除其中过期的；若过期比例 > 25%，重复抽样 | 主动回收，避免内存泄漏 |
+| 定期删除 | 每 100ms（`hz 10`）抽样扫描带过期时间的 key（单轮桶数上限约抽样数 ×20），删除其中过期的；单轮删完若过期比例仍 > 10%（随 `active-expire-effort` 递减至 1%）则继续下一轮；**25% 是慢周期 CPU 时间占比上限，不是继续抽样阈值** | 主动回收，避免内存泄漏 |
 
 **这就是"内存没满但 key 明明过期了还占着内存"的原因**：定期删除是抽样，可能漏掉；只有被访问时才一定删。
 
@@ -407,7 +418,7 @@ sequenceDiagram
     participant M as 主节点
     S->>M: REPLCONF listening-port / PSYNC ? -1
     M->>M: fork 子进程生成 RDB
-    M->>S: +FULLRESYNC <runid> <offset>
+    M->>S: +FULLRESYNC <replid> <offset>
     M->>S: 发送 RDB 文件
     Note over M: 期间写命令写入 replication buffer
     S->>S: 清空旧数据，加载 RDB
@@ -419,10 +430,10 @@ sequenceDiagram
 
 | 类型 | 触发条件 | 代价 |
 | --- | --- | --- |
-| 全量同步 | 首次连接 / `runid` 不匹配 / offset 不在 backlog 范围 | fork + 传输整个 RDB，最重 |
-| 增量同步 | `runid` 匹配且 offset 在 `repl_backlog` 内 | 只传缺失命令 |
+| 全量同步 | 首次连接 / `replid` 不匹配（旧文档称 runid）/ offset 不在 backlog 范围 | fork + 传输整个 RDB，最重 |
+| 增量同步 | `replid` 匹配且 offset 在 `repl_backlog` 内 | 只传缺失命令 |
 
-`repl_backlog` 是主节点上的一个**环形缓冲区**（`repl-backlog-size` 默认 1MB）。它决定了"从节点断线多久内可以增量恢复"。写入量大的实例必须调大（计算公式：`平均写入速率 × 允许断线秒数`），否则每次重连都是全量同步，形成"同步风暴"。
+`repl_backlog` 是主节点上的复制积压缓冲（`repl-backlog-size` 默认 1MB；≤6.2 是环形缓冲区，7.0 起改为共享块链表实现，被慢从节点引用时可超过设定值）。它决定了"从节点断线多久内可以增量恢复"。写入量大的实例必须调大（计算公式：`平均写入速率 × 允许断线秒数`），否则每次重连都是全量同步，形成"同步风暴"。
 
 **关键认知**
 
@@ -440,7 +451,7 @@ sequenceDiagram
 | --- | --- |
 | 主观下线（SDOWN） | 单个哨兵在 `down-after-milliseconds` 内 ping 不通 |
 | 客观下线（ODOWN） | 达到 `quorum` 个哨兵都认为它下线 |
-| 领导者选举 | 基于 Raft，需要**多数派**（majority）授权，避免脑裂 |
+| 领导者选举 | 基于 Raft，需要**多数派**（majority）授权且票数 ≥ `quorum`，避免脑裂 |
 | 选新主 | 优先级 `replica-priority` → 复制 offset 最大 → runid 最小 |
 | 通知与切换 | 其他从节点 `REPLICAOF` 新主；客户端通过哨兵查询新地址 |
 
@@ -789,7 +800,7 @@ slowlog-log-slower-than 10000   # 微秒，10ms；0 = 记录所有，-1 = 关闭
 slowlog-max-len 128             # 最多保存条数（内存中的队列）
 ```
 
-`slowlog` 只记录**命令执行时间**，不含网络和排队，也不记录 `EXEC` 内部的单条命令（只记 `EXEC` 本身）。
+`slowlog` 只记录**命令执行时间**，不含网络和排队。事务内每条命令独立计时、独立进 slowlog；`EXEC` 自身因 `SKIP_SLOWLOG` 标志不进 slowlog，但总耗时计入 commandstats（AOF 重放路径除外）。
 
 ### 9.4 容量与部署经验值
 
@@ -962,7 +973,7 @@ return stock - tonumber(ARGV[2])
 | 11 | 为什么 zset 要 dict + skiplist | dict 给 O(1) 查分，跳表给有序/范围/排名 |
 | 12 | 跳表为什么不用红黑树 | 范围查询简单、实现简单、span 支持排名、无锁友好 |
 | 13 | 跳表层高概率 | p=1/4，最大 32 层 |
-| 14 | hash 底层 | listpack（≤128 且 ≤64B）/ hashtable |
+| 14 | hash 底层 | listpack（≤512 且 ≤64B）/ hashtable |
 | 15 | list 底层 | quicklist（节点内是 listpack） |
 | 16 | set 底层 | intset / listpack（7.2+）/ hashtable |
 | 17 | SDS 相比 C 字符串 | O(1) 长度、二进制安全、预分配、惰性释放 |
@@ -979,7 +990,7 @@ return stock - tonumber(ARGV[2])
 | 28 | LFU 解决什么问题 | LRU 被全表扫描污染，LFU 看频率 |
 | 29 | 主从复制是同步还是异步 | 异步，主库写完即返回 |
 | 30 | 全量同步靠什么 | fork 生成 RDB + replication buffer |
-| 31 | 增量同步靠什么 | runid + offset + repl_backlog |
+| 31 | 增量同步靠什么 | replid + offset + repl_backlog |
 | 32 | 哨兵解决什么 | 自动故障转移，不解决分片 |
 | 33 | Cluster 槽位数 | 16384 |
 | 34 | MOVED 和 ASK 区别 | MOVED 永久迁移（更新表），ASK 临时（不更新） |
