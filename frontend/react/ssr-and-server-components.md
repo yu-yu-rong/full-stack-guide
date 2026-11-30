@@ -482,7 +482,7 @@ Server Function 负责「在服务端执行」，客户端 Actions 体系负责�
 | --- | --- | --- |
 | `fetch(url, { next: { revalidate: 60 } })` | 单个数据源 | 数据源级 TTL |
 | `export const revalidate = 60`（段配置） | 整个路由段 | 页面级 TTL |
-| `revalidateTag('posts')`（在 Server Function 中调用） | 同标签的所有缓存 | 写操作后精准失效 |
+| `revalidateTag('posts')`（在 Server Function 中调用） | 同标签的所有缓存 | 写操作后精准失效；**Next 16 起签名改为 `revalidateTag(tag, profile)`（第二参传 cacheLife profile），单参已废弃**，详见 Next.js 主题缓存专题 |
 | `router.refresh()` | 仅客户端：重渲染当前路由段，**不清** Data Cache / Full Route Cache | 与 `revalidatePath` 的区别是高频考点：后者清服务端缓存，前者不清 |
 
 ### 6.4 TanStack Query / Redux 在 RSC 时代的位置
