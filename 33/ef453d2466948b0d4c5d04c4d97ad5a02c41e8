@@ -1,0 +1,20 @@
+README.md
+  s_d6071ae9ec63c4::t_e242c4d46f1176 14-15,25,39,50,64,77,95,109,121,130,139,153,165,180,193,205-206,219,228,242,255,268,277,289,300,318,330,337,346
+  s_d6071ae9ec63c4::t_e7e69a7a7c90bc 96-108,110-120,122-129,131-138,140-152,154-164,166-179,181-192,194-204,301-317,319-329,331-336,338-345
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "33ef453d2466948b0d4c5d04c4d97ad5a02c41e8",
+  "prompts": {},
+  "sessions": {
+    "s_d6071ae9ec63c4": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_5eg6zi8nerev",
+        "model": "auto"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    }
+  }
+}
