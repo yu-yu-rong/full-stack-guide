@@ -767,10 +767,10 @@ sequenceDiagram
 | 吞吐 | 百万级/s（批量+日志） | 十万级/s | 万级/s | 高（分层架构） |
 | 延迟 | ms~几十 ms | ms 级 | 微秒~ms 级 | ms 级 |
 | 顺序 | 分区内有序 | 队列内有序 | 单队列有序 | 分区内有序 |
-| 延迟消息 | 无原生（自建，8.4） | 原生（4.x 级别/5.x 任意时间） | 插件（TTL+DLX） | 原生 |
+| 延迟消息 | 无原生（自建，8.4） | 原生（4.x 18 级 / 5.x 任意时间） | 4.4+ quorum 原生（`x-opt-delivery-time`）；4.3 delayed retry；更早用 TTL+DLX/插件（插件已归档） | 原生 |
 | 事务消息 | Kafka 事务（流场景） | 半消息+回查（业务场景） | 无分布式事务消息 | 无 |
 | 死信/重试 | 消费组自建；Share Groups 4.4 起原生 DLQ（KIP-1191） | 原生重试队列+DLQ | 原生 DLX | 原生 |
-| 存储模型 | broker 本地日志+分层存储 | broker 本地 commitlog | 内存+磁盘队列 | 计算存储分离（BookKeeper） |
+| 存储模型 | broker 本地日志+分层存储 | broker 本地 commitlog | classic 每队列索引/存储、quorum Raft 日志、stream 追加段 | 计算存储分离（BookKeeper） |
 | 生态 | Connect/Streams 最强 | 阿里系业务生态 | AMQP 多语言 | 多租户/跨地域复制 |
 
 **选型结论（面试直接背）**：
