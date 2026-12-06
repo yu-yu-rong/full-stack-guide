@@ -62,6 +62,7 @@
 | [RocketMQ 事务消息与顺序消息](transaction-and-ordered-messages.md) | 半消息、回查、事务状态、顺序消息实现与边界、与 Kafka 对比 |
 | [RocketMQ 定时/延迟消息、消费重试与消息过滤](delay-retry-and-filtering.md) | 4.x 18 级、5.x TimerWheel、重试队列、DLQ、Tag/SQL92 |
 | [RocketMQ 高可用、运维治理与选型](reliability-operations-and-selection.md) | DLedger Controller、可靠性、堆积、监控、故障排查、MQ 对比与版本演进 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：1 基础认知 / 2 架构与消息流转 / 3 存储引擎 / 4 生产者 / 5 消费者 / 6 定时延迟与过滤 / 7 高可用与运维 / 8 选型与对比 / 9 版本演进 / 10 快问快答 40 题 / 11 答题模板与反问 / 12 参考资料。
 

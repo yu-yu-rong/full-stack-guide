@@ -55,6 +55,7 @@
 | 数据表示与编码：补码、IEEE 754 浮点、字符编码与字节序 | [data-representation-and-encoding.md](data-representation-and-encoding.md) | 补码与溢出、IEEE 754、UTF-8/UTF-16、大小端、对齐与结构体 |
 | 编译、链接与装载：从源码到进程地址空间 | [compile-link-load-and-runtime.md](compile-link-load-and-runtime.md) | 四阶段、ELF、静态/动态链接、PIC/GOT/PLT、栈帧与 ABI、ASLR |
 | 总线、IO 与性能度量：DMA、SSD、CPI 与 Amdahl | [bus-io-and-performance-metrics.md](bus-io-and-performance-metrics.md) | PCIe/DMA/中断、HDD/SSD/NVMe、IOPS、CPI/IPC、Amdahl、基准测试 |
+| 高频面试题速记（80% 场景版） | [interview-high-frequency.md](interview-high-frequency.md) | 只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 > 五篇专题与本篇配套。
 

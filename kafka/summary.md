@@ -59,6 +59,7 @@
 | [KRaft 模式与 Controller：元数据管理演进](kraft-and-controller.md) | ZooKeeper 时代问题、KRaft/Raft 元数据日志、controller 选举、动态 quorum、迁移 |
 | [Kafka 可靠性工程：防丢、防重与积压治理](reliability-and-backlog.md) | 全链路丢失/重复场景与配置组合、积压排查处理、延迟消息/死信方案、容量与监控 |
 | [Kafka 生态选型与新版特性](ecosystem-and-new-features.md) | Connect/Streams、分层存储 KIP-405、Share Groups KIP-932、MQ 对比、版本演进 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

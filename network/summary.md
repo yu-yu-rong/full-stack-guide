@@ -61,6 +61,7 @@
 | 实时通信：WebSocket、SSE 与长轮询选型 | [websocket-sse-and-realtime.md](websocket-sse-and-realtime.md) | Upgrade 握手、帧格式、心跳重连、水平扩展、WebTransport |
 | 同源策略、CORS 与常见网络攻击 | [cors-and-web-network-security.md](cors-and-web-network-security.md) | 同源、预检、credentials、CSRF/SameSite、SSRF、DDoS、纵深防御 |
 | 网络排查与调优：工具链、抓包与内核参数 | [network-troubleshooting-and-tuning.md](network-troubleshooting-and-tuning.md) | 分层排查、tcpdump/ss、症状定位、内核参数、容器网络 |
+| 高频面试题速记（80% 场景版） | [interview-high-frequency.md](interview-high-frequency.md) | 只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

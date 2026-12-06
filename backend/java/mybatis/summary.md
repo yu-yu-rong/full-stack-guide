@@ -60,6 +60,7 @@
 | [MyBatis 与 Spring 集成及事务管理](spring-integration-and-transaction.md) | 三件套与 @MapperScan 注册链、SqlSessionTemplate 线程安全、SpringManagedTransaction、starter 自动装配、多数据源 |
 | [MyBatis 批量操作与性能优化](batch-and-performance.md) | foreach/BATCH/rewriteBatchedStatements、自增主键回填、流式查询 Cursor/ResultHandler、虚拟线程与 JDBC |
 | [MyBatis-Plus 与 ORM 生态选型](mybatis-plus-and-ecosystem.md) | MyBatis vs Hibernate/jOOQ、BaseMapper 注入原理、LambdaQueryWrapper、MybatisPlusInterceptor、MyBatis-Flex 与 mybatis-dynamic-sql |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

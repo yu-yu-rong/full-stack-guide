@@ -57,6 +57,7 @@
 | [Spring Boot 的 JAR 为什么可以直接运行？](boot-executable-jar.md) | fat jar 布局与 MANIFEST、启动器家族与嵌套 jar 类加载、分层 jar 与启动加速取舍 |
 | [@Async 注解原理分析](async-annotation-principle.md) | 代理注册链与执行器选择顺序、默认线程池坑、异常与上下文边界、异步事件组合语义 |
 | [Spring MVC 请求处理流程详解](mvc-request-flow.md) | doDispatch 源码走读、参数/返回值 SPI 与自定义注解示例、三层增强对比、统一异常处理与异步请求 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

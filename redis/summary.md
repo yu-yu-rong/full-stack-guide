@@ -52,6 +52,7 @@
 | [stream-and-messaging.md](stream-and-messaging.md) | Stream 消费组/PEL/XAUTOCLAIM、Pub/Sub vs 分片 Pub/Sub、与 Kafka 对比 |
 | [performance-and-troubleshooting.md](performance-and-troubleshooting.md) | 延迟预算模型、slowlog/LATENCY、阻塞清单、大 key/热 key 治理、SCAN 反向二进制迭代 |
 | [scenario-design-cookbook.md](scenario-design-cookbook.md) | 排行榜、限流四算法、延时队列、秒杀分桶、签到/UV、geo 附近的人、分布式 ID |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

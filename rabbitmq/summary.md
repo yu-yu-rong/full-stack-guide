@@ -64,6 +64,7 @@
 | [RabbitMQ 流控、集群与高可用](flow-control-cluster-and-ha.md) | credit flow、内存/磁盘告警、集群与分区、quorum 部署、federation/shovel |
 | [RabbitMQ TTL、死信、延迟与优先级](ttl-dlx-delay-and-priority.md) | TTL、DLX、延迟三种实现、优先级、毒丸消息 |
 | [RabbitMQ 运维排查、版本演进与选型](operations-selection-and-version-evolution.md) | 监控指标、故障排查、性能调优、MQ 对比、4.x 演进与升级 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

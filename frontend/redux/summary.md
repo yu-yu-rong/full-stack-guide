@@ -60,6 +60,7 @@
 | [RTK Query 与 server state](rtk-query-and-server-state.md) | createApi、缓存生命周期与 tag 失效、乐观更新、vs TanStack Query |
 | [性能优化与状态规范化](performance-and-normalization.md) | Reselect 记忆化、createEntityAdapter 规范化、重渲染排查与工程组织 |
 | [生态演进与选型](ecosystem-evolution-and-selection.md) | 从 Flux 到 RTK 演进史、2026 选型判断、SSR/RSC 工程账、迁移路径 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

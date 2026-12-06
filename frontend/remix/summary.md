@@ -58,6 +58,7 @@
 | [vite-and-engineering.md](vite-and-engineering.md) | Vite 插件、HMR/HDR、部署适配器、split route modules、typegen |
 | [http-semantics-cache-sessions.md](http-semantics-cache-sessions.md) | headers 导出与 HTTP 缓存、cookie/session API、认证模式与 CSRF |
 | [remix-vs-nextjs-selection.md](remix-vs-nextjs-selection.md) | 与 Next.js 心智模型/缓存对比、何时不用 Remix、场景选型 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

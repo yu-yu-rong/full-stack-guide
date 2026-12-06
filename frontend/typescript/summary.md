@@ -66,6 +66,7 @@
 | [运行时边界与校验](runtime-boundary-and-validation.md) | 类型擦除的边界、zod 等运行时校验、API 契约与代码生成、错误建模 |
 | [React 与 TypeScript](react-and-typescript.md) | 组件 props、泛型组件、事件与 hooks 类型、ref 与 React 19 类型 |
 | [TypeScript 7 原生编译器与迁移](typescript-7-native-and-migration.md) | 5.x 特性回顾、6.0 默认值与弃用、7.0 Go 原生编译器、生态限制与迁移 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

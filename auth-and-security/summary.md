@@ -67,6 +67,7 @@
 | [应用层密码学实践与误用：选型、签名与密钥管理](crypto-practice-and-pitfalls.md) | 五类原语速查、AES-GCM nonce 约束、签名/MAC/哈希三分、盲索引、KMS |
 | [API 安全与开放平台：签名、防重放与服务间认证](api-security-design.md) | 签名协议设计场景题、nonce 防重放、webhook 验签、服务间认证、网关安全 |
 | [Spring Security 工程实践：过滤器链、认证架构与 JWT 落地](spring-security-practice.md) | 过滤器链顺序、SecurityContextHolder、方法级授权失效、前后端分离配置、JWT resource server |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 跨主题关联：Cookie 报文与浏览器行为见 [HTTP 语义、缓存与 Cookie](../network/http-semantics-caching-and-cookies.md)；同源策略、CORS 与 CSRF 的网络层视角见 [同源策略、CORS 与常见网络攻击](../network/cors-and-web-network-security.md)；前端转义与 CSP 见 [HTML 与前端安全](../frontend/html/html-and-security.md)；TLS 细节见 [HTTPS 与 TLS](../network/https-and-tls.md)。
 

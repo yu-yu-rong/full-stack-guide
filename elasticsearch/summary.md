@@ -85,6 +85,7 @@
 | [向量检索、HNSW 与混合检索](vector-search-and-hybrid.md) | dense_vector、kNN、HNSW、int8/BBQ/DiskBBQ、RRF、semantic_text |
 | [ES\|QL、9.x 演进与生态选型](esql-and-new-versions.md) | ES\|QL、LOOKUP JOIN、Columnar Mode、Lucene 10、许可与 OpenSearch 对比 |
 | [索引生命周期、快照、CCR 与高可用运维](ops-lifecycle-and-availability.md) | ILM/冷热分层、快照与 SLM、CCR、部署拓扑、滚动升级、安全 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ---
 

@@ -74,6 +74,7 @@
 | [搜索、LBS 与内容系统](search-lbs-and-content-systems.md) | 倒排索引与 ES、自动补全、GeoHash/S2/H3、对象存储与上传、短链 |
 | [AI 应用系统架构](ai-application-architecture.md) | LLM 网关、推理服务与 batching、RAG、向量库、Agent、降级与成本 |
 | [多租户、安全与成本](multi-tenancy-security-and-cost.md) | 三种隔离模型、租户路由与越权、认证授权、数据安全、防刷、FinOps |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

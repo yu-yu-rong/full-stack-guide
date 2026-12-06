@@ -59,6 +59,7 @@
 | IO 模型与零拷贝：从 select 到 epoll 与 io_uring | [io-models-and-zero-copy.md](io-models-and-zero-copy.md) | 五种 IO 模型、epoll 内部、LT/ET、sendfile/splice、io_uring |
 | 内核机制与容器隔离：系统调用、中断、namespace 与 cgroup | [kernel-syscall-interrupt-and-containers.md](kernel-syscall-interrupt-and-containers.md) | syscall 入口、中断下半部、eBPF、8 种 namespace、cgroup v2、容器边界 |
 | Linux 性能排查实战：USE 方法、工具链与典型案例 | [linux-performance-troubleshooting.md](linux-performance-troubleshooting.md) | USE、CPU/内存/IO/网络工具链、容器陷阱、真实案例复盘 |
+| 高频面试题速记（80% 场景版） | [interview-high-frequency.md](interview-high-frequency.md) | 只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

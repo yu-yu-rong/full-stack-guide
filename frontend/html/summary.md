@@ -58,6 +58,7 @@
 | [可访问性与 ARIA](accessibility-and-aria.md) | accessibility-and-aria.md | 语义化与 a11y、alt 决策树、ARIA 第一规则、tabindex、焦点管理、live region |
 | [Web Components 与现代 HTML](web-components-and-modern-html.md) | web-components-and-modern-html.md | 三件套、dialog/popover/inert、Web Storage/History 等 HTML5 API 家底 |
 | [HTML 与前端安全](html-and-security.md) | html-and-security.md | HTML 转义与 XSS、CSP、iframe sandbox、rel=noopener、Trusted Types |
+| 高频面试题速记（80% 场景版） | [interview-high-frequency.md](interview-high-frequency.md) | 只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

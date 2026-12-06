@@ -59,6 +59,7 @@
 | [patterns-in-jdk.md](patterns-in-jdk.md) | JDK 模式全景表、AQS 模板方法、fail-fast、Integer 缓存 == 陷阱 |
 | [modern-java-and-anti-patterns.md](modern-java-and-anti-patterns.md) | Lambda 替代对照、sealed+record+模式匹配 vs visitor、DDD 落点、过度设计信号清单 |
 | [principles-and-uml.md](principles-and-uml.md) | SOLID 逐条反例正例、迪米特与合成复用、UML 六种关系、聚合组合辨析 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

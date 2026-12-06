@@ -64,6 +64,7 @@
 | [安全与治理](security-and-governance.md) | 直接/间接注入、数据外泄、供应链与幻觉包、许可合规、企业策略与审计 |
 | [效果评估与度量](evaluation-and-metrics.md) | pass@k 与偏差、SWE-bench 系列、LLM-as-judge、离线评测集、在线指标与 ROI |
 | [团队落地与选型](team-adoption-and-practices.md) | 工具谱系与选型矩阵、spec-driven、PR 流程改造、私有化部署、成本与反模式 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

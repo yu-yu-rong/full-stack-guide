@@ -63,6 +63,7 @@
 | [ThreadLocal 与上下文传递](threadlocal.md) | ThreadLocalMap 与弱引用、内存泄漏链、线程池污染、InheritableThreadLocal/TTL/ScopedValue |
 | [死锁与并发问题排查](deadlock-and-troubleshooting.md) | 四条件与破解、jstack/Arthas/JFR、CPU 飙高与锁竞争排查、伪共享 |
 | [虚拟线程与结构化并发](virtual-threads.md) | Loom 原理与 pinning、JDK24 JEP491、结构化并发、迁移清单 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

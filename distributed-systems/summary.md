@@ -60,6 +60,7 @@
 | 一致性哈希与数据分片：分布、路由与扩容 | [consistent-hashing-and-sharding.md](consistent-hashing-and-sharding.md) | 一致性哈希/虚拟节点、16384 槽、分片键、扩容迁移 |
 | 时钟与顺序：从 Lamport 时钟到 TrueTime 与 HLC | [clocks-and-ordering.md](clocks-and-ordering.md) | NTP/TrueTime、Lamport/向量/HLC、顺序性、时钟回拨 |
 | 分布式追踪：Dapper 模型与 OpenTelemetry 实践 | [distributed-tracing.md](distributed-tracing.md) | Dapper 模型、上下文透传、OTel、采样 |
+| 高频面试题速记（80% 场景版） | [interview-high-frequency.md](interview-high-frequency.md) | 只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

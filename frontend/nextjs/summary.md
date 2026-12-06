@@ -63,6 +63,7 @@
 | [构建体系：Turbopack、SWC 与 React Compiler](turbopack-and-build.md) | Turbopack 架构与默认化、SWC 编译层、Compiler 接入 |
 | [部署形态与运行时：Vercel、self-hosting 与环境配置](deployment-and-runtimes.md) | 部署差异清单、Build Adapters、env 边界与密钥治理 |
 | [Pages Router vs App Router：对比、迁移与取舍](pages-router-vs-app-router.md) | 双 router 对照、渐进迁移策略、版本时间线 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

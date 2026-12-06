@@ -67,6 +67,7 @@
 | [性能排查实战](performance-troubleshooting.md) | USE/RED、工具链、七大案例、锁与长事务定位 |
 | [备份与恢复](backup-and-recovery.md) | mysqldump/xtrabackup、PITR、误删恢复、备份策略 |
 | [版本演进与生态选型](ecosystem-and-new-features.md) | 8.0/8.4 LTS/9.x、MySQL vs PG、云原生、HeatWave |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

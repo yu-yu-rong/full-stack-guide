@@ -63,6 +63,7 @@
 | [Set 家族与去重](set-family-and-dedup.md) | HashSet/LinkedHashSet/TreeSet 底层源码、EnumSet 位图、BitSet 与布隆过滤器、去重与集合运算、并发 Set |
 | [Map 家族与导航](map-family-and-navigation.md) | Map 默认方法语义、Hashtable/Properties/EnumMap 源码、SortedMap/NavigableMap、Map 遍历性能与选型 |
 | [集合的线程安全选型](thread-safe-collections-selection.md) | synchronized 包装、Hashtable/Vector、ConcurrentHashMap 设计层与复合操作、CopyOnWrite 代价、选型决策与排查 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

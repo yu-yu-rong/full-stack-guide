@@ -60,6 +60,7 @@
 | [模块系统：CommonJS 与 ESM](modules-commonjs-and-esm.md) | 值拷贝 vs live binding、循环依赖、tree shaking、动态 import、exports |
 | [内存管理与垃圾回收](memory-management-and-gc.md) | V8 分代堆、Scavenge/标记整理、Orinoco、内存泄漏排查、弱引用 |
 | [对象属性与深浅拷贝](objects-properties-and-copy.md) | 属性描述符、freeze/seal、枚举顺序、structuredClone、手写深拷贝 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

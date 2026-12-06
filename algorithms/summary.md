@@ -67,6 +67,7 @@
 | [概率数据结构与海量数据处理](probabilistic-and-large-scale-data.md) | 位图、布隆、HyperLogLog、Count-Min、蓄水池抽样、外部排序 |
 | [位运算与数学技巧](bit-manipulation-and-math.md) | lowbit、位计数、子集枚举、GCD/快速幂/筛法、随机化、浮点精度 |
 | [算法面试策略与题型模式](interview-strategy-and-patterns.md) | 四步解题法、题型地图、复杂度口述、follow-up、AI 时代面试 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 本文目录：
 

@@ -62,6 +62,7 @@
 | [React 状态管理与选型](state-management.md) | useSyncExternalStore 契约、Redux/RTK 原理、Zustand/Jotai 机制、TanStack Query、选型决策 |
 | [React 19 与并发特性](react19-and-concurrency.md) | useTransition/useDeferredValue、Suspense 协调、use()、Actions、Activity/ViewTransition |
 | [SSR 与 Server Components](ssr-and-server-components.md) | SSR/SSG/ISR 全景、水合与 mismatch、RSC 心智模型、Server Actions、Next.js App Router |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

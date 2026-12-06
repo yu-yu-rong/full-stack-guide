@@ -82,6 +82,7 @@
 | [服务治理与可靠性：超时、重试、限流熔断、优雅上下线与上下文透传](governance-and-reliability.md) | 超时优先级与传递、重试幂等与重试风暴、限流熔断降级、优雅停机与预热、RpcContext 与异步上下文 |
 | [可观测性、运维与性能调优：Metrics、Tracing、QoS 与故障排查](observability-ops-and-tuning.md) | 内置 Metrics/Tracing、accesslog、QoS 命令与 Admin、故障排查 SOP、性能调优与压测 |
 | [版本演进与生态选型：Dubbo 3.x 云原生路线、Mesh 与 Spring Cloud/gRPC 对比](ecosystem-evolution-and-selection.md) | 2.6→3.3 演进、兼容矩阵、升级路径、K8s/Proxyless Mesh、多语言、横向对比与不该用的场景 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 **本文目录：**
 

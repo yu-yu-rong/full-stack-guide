@@ -62,6 +62,7 @@
 | [GC 调优与内存问题](gc-tuning-and-memory-issues.md) | 参数体系、GC 日志解读、OOM 分类、堆 dump 与 MAT、典型调优案例、容器内存 |
 | [JVM 性能排查工具链](performance-tools-and-troubleshooting.md) | jcmd/attach 机制、JFR/JMC、线程分析、CPU 飙高 SOP、async-profiler 火焰图、Arthas、NMT 与堆外排查 |
 | [JVM 版本演进与生态](jvm-evolution-and-ecosystem.md) | JDK 8→25 关键变更、紧凑对象头、Leyden AOT、GraalVM/native image、CRaC、OpenJ9、升级选型 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 

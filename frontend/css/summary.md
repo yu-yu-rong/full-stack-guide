@@ -63,6 +63,7 @@
 | [经典布局与居中方案全解](classic-layouts-and-centering.md) | 居中全表、圣杯/双飞翼推演、等高列、sticky footer、文本截断、瀑布流与三角形 |
 | [颜色、字体与视觉效果](colors-typography-and-visuals.md) | oklch/lab/color-mix/相对颜色、暗色模式与令牌、font-display 与可变字体、渐变/滤镜/混合模式 |
 | [CSS 架构、方法论与工程化](css-architecture-and-scaling.md) | BEM/OOCSS/ITCSS/原子化、CSS Modules/CSS-in-JS/Shadow DOM 隔离、设计令牌、构建链、选型矩阵 |
+| [interview-high-frequency.md](interview-high-frequency.md) | 高频面试题速记（80% 场景版）：只收约 80% 面试场景的高频题，面试前 15 分钟速览 |
 
 ### 0.5 本文目录
 
