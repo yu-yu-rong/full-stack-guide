@@ -1,0 +1,667 @@
+frontend/nextjs/summary.md
+  s_edf7653f16d996::t_3f4f018aace814 66
+frontend/css/summary.md
+  s_542e13e8a0b720::t_38d2994c4e8d8d 66
+distributed-systems/interview-high-frequency.md
+  s_658877eebc4c56::t_d25ddbc18154bb 234
+  s_c37eb7336ec03f::t_bb4a46b573a489 350
+  s_658877eebc4c56::t_fefde783e4ba68 325
+  s_658877eebc4c56::t_a557fc25d2898d 1-35,37-168,170-233,235-324,326-347,349,351-386,388-424,426-441
+  s_658877eebc4c56::t_ee5e7652f5fd02 425
+  s_658877eebc4c56::t_905953eb2b080e 387
+  s_658877eebc4c56::t_fc656970d0e18e 348
+  s_c37eb7336ec03f::t_bab3ab4104e4a6 169
+frontend/typescript/interview-high-frequency.md
+  s_69937fbdbe3789::t_69e4af09099561 473-474
+  s_69937fbdbe3789::t_335923cdb43644 374
+  s_69937fbdbe3789::t_5bd9fbe746f4ba 356
+  s_69937fbdbe3789::t_a6e1b237febfd3 282
+  s_69937fbdbe3789::t_0b5b554e4497aa 106
+  s_69937fbdbe3789::t_a11facdb8aa612 195
+  s_69937fbdbe3789::t_ab9e2d0cdf5ca2 1-45,47-51,53-105,107-194,196-281,283-355,357-373,375-402,404-472,475-476
+  s_69937fbdbe3789::t_68e6e63b6808e8 403
+  s_69937fbdbe3789::t_aff382953d3304 46,52
+frontend/redux/interview-high-frequency.md
+  s_e8d6ede564b02b::t_80088adffa5e42 96,333
+  s_e8d6ede564b02b::t_c6dfb5e79fad75 279
+  s_e8d6ede564b02b::t_3d5614fd556f54 13,16-18,20-21,25,29
+  s_e8d6ede564b02b::t_a51dd814bb93fa 341
+  s_e8d6ede564b02b::t_bf7d575adb3089 268
+  s_e8d6ede564b02b::t_d4eb653e85c995 376
+  s_e8d6ede564b02b::t_0781ef8e6e5de9 435-436
+  s_e8d6ede564b02b::t_7e3ac2bdff18dd 179
+  s_e8d6ede564b02b::t_15b56087ed39a1 469-482
+  s_e8d6ede564b02b::t_df2c113bd99e00 1-12,14-15,19,22-24,26-28,30-85,87-95,97-122,124-140,142-178,180-267,269-278,280-332,334-340,342-375,377-434,437-468,483-504
+  s_e8d6ede564b02b::t_70be0adf68b0b4 86
+  s_e8d6ede564b02b::t_1518c7a3a55e9d 123
+  s_e8d6ede564b02b::t_d5e35cbfe0868d 141
+frontend/remix/interview-high-frequency.md
+  s_ccd14601f5fbdb::t_94086ed016bd20 18-19,21-22,25
+  s_ccd14601f5fbdb::t_9c5ca4aab0e136 43,49,67,79,85,99,105,117,123,135,141,173,179,191,197,209,215,233,247,253,289,307,327,345,359,373,387,424-431
+  s_ccd14601f5fbdb::t_9b69649c454b26 396
+  s_ccd14601f5fbdb::t_4884ba85f56abb 11
+  s_ccd14601f5fbdb::t_a94ee0046cfbf2 121
+  s_ccd14601f5fbdb::t_db25bcf82f05a2 413
+  s_ccd14601f5fbdb::t_ab2d4e2d4be258 61
+  s_ccd14601f5fbdb::t_e63c025b81fcd3 1-2,4-10,12-16,28-42,44-48,50-60,62-66,68-78,80-84,86-98,100-104,106-116,118-120,122,124-134,136-140,142,161-162,164-172,174-178,180,182-190,192-196,198,200-208,210-214,216,218-232,234-236,238-246,248-252,254,256-270,272,274-288,290,292-306,308-310,312-326,328,330-344,346-358,360-372,374-386,388-395,397-412,414-423,432-445,447-454
+  s_ccd14601f5fbdb::t_f197599e1709e3 3,17,20,23-24,26-27,143-160,163,181,199,217,237,255,273,291,311,329,446
+computer-fundamentals/interview-high-frequency.md
+  s_9c32151f911d85::t_90b48cc7d60d50 263
+  s_9c32151f911d85::t_aeca3b2f6a9ef5 85,92
+  s_9c32151f911d85::t_7945a688fad868 163
+  s_9c32151f911d85::t_2f42368397335b 47
+  s_9c32151f911d85::t_bcc56c8f594b93 285
+  s_9c32151f911d85::t_0dfe5141381404 351
+  s_9c32151f911d85::t_9f6af6ed764269 131
+  s_9c32151f911d85::t_ee95d58c51a576 235
+  s_2075aadff8d1da::t_2d107ee13b9d1f 251
+  s_9c32151f911d85::t_b6a70629483d79 119,126
+  s_9c32151f911d85::t_03a5649392b926 101
+  s_9c32151f911d85::t_402c80ebe3f27c 111
+  s_9c32151f911d85::t_ce39fd319f658d 295
+  s_9c32151f911d85::t_dc62e2f5452035 281
+  s_9c32151f911d85::t_43f1c380797e9c 301
+  s_9c32151f911d85::t_179f879e258144 97
+  s_9c32151f911d85::t_6df22eccfffd2f 213
+  s_9c32151f911d85::t_09f7316668bf6e 151
+  s_9c32151f911d85::t_aeb5d5aedafa92 313
+  s_9c32151f911d85::t_730a07db94e068 365
+  s_9c32151f911d85::t_9efd5ed7f6eef1 217
+  s_2075aadff8d1da::t_404816006d88dd 1-34,36-41,43-46,48-50,52-57,59-62,64-68,70-80,82-84,86-91,93-96,98-100,102-107,109-110,112,114-118,120-125,127-129,132-134,136-146,148-150,152-162,164-168,170-180,182-184,186-196,198-200,202-212,214-216,218-228,230-234,236-246,248-250,252-262,264-268,270-280,282-284,286-294,297-300,302-312,314-350,352-357,359-364,366-388
+  s_9c32151f911d85::t_97829864b5a133 269
+  s_9c32151f911d85::t_dda8f3f9b1601e 51,58
+  s_9c32151f911d85::t_93c630124fa392 135
+  s_9c32151f911d85::t_9d2751efb95e33 169
+  s_9c32151f911d85::t_fed23249e65a91 181
+  s_9c32151f911d85::t_00d85c27e44522 296
+  s_9c32151f911d85::t_6c6db4603158b8 42
+  s_9c32151f911d85::t_f7ec2694d4daf4 108
+  s_9c32151f911d85::t_7ed8d36ae57971 147
+  s_9c32151f911d85::t_cefbb6299a713d 69
+  s_9c32151f911d85::t_e8ff8482855980 81
+  s_9c32151f911d85::t_b4100154d2a7fb 197
+  s_9c32151f911d85::t_2e29ab05495528 229
+  s_9c32151f911d85::t_0428246caf86f5 247
+  s_9c32151f911d85::t_b83441530dee0a 63
+  s_9c32151f911d85::t_dc8a198cc2386d 358
+  s_9c32151f911d85::t_1084930fea62f4 113
+  s_9c32151f911d85::t_2b69214703ecf9 185
+  s_9c32151f911d85::t_ff11c01f45a143 130
+backend/java/spring/interview-high-frequency.md
+  s_ff6cc6b60eb2ed::t_f8a9975add0b1d 224
+  s_ff6cc6b60eb2ed::t_1e3e02ded23aae 65,82,403,417-418
+  s_ff6cc6b60eb2ed::t_65aa6fd42186b0 124-125
+  s_ff6cc6b60eb2ed::t_4105cbec3369c8 327
+  s_ff6cc6b60eb2ed::t_d813ffcbda4584 83
+  s_ff6cc6b60eb2ed::t_e08aea73628c03 314
+  s_ff6cc6b60eb2ed::t_3c31e28cb25147 401
+  s_ff6cc6b60eb2ed::t_6b6519304dcd80 181
+  s_ff6cc6b60eb2ed::t_a9a5076c4741ce 21,107,128,160,175,227,306,309,324,340-341
+  s_ff6cc6b60eb2ed::t_a1c464043d3df5 44,49,60,78,94,99,110,115,144,149,165,178,194,199,210,215,228,233,249,260,265,276,281,299,310,315,328,344,349
+  s_ff6cc6b60eb2ed::t_e0bfb8e11a94b0 244
+  s_ff6cc6b60eb2ed::t_388792c0ab495e 412-416,419
+  s_ff6cc6b60eb2ed::t_9c51a5a7747704 1-20,22-43,45-48,50-59,61-64,66-77,79-81,84-93,95-98,100-106,108-109,111-114,116-123,126-127,129-143,145-148,150-159,161-164,166-174,176-177,179-180,182-193,195-198,200-209,211-214,216-223,225-226,229-232,234-243,245-248,250-259,261-264,266-275,277-280,282-298,300-305,307-308,311-313,316-323,325-326,329-339,342-343,345-348,350-400,402,404-411,420-441
+frontend/typescript/summary.md
+  s_69937fbdbe3789::t_be5c698052d060 69
+network/interview-high-frequency.md
+  s_815548e897ba93::t_47e7f0dd4c97c6 28
+  s_815548e897ba93::t_01ae1bf39d82ee 199
+  s_815548e897ba93::t_b27078cb0cb990 11
+  s_815548e897ba93::t_e8727c376b58e6 127
+  s_815548e897ba93::t_7d5ee5077a8371 235
+  s_815548e897ba93::t_6bffaa3c8eccb6 454-455
+  s_815548e897ba93::t_40321b71443246 51
+  s_815548e897ba93::t_9fccc0ec0f7873 203
+  s_815548e897ba93::t_1950e998d7f9c4 181
+  s_815548e897ba93::t_a52ce797e2c23e 161
+  s_815548e897ba93::t_7afd3dc6c0d8c4 277
+  s_815548e897ba93::t_6df5f189066eba 327
+  s_815548e897ba93::t_e096b32988a722 45
+  s_815548e897ba93::t_71634d7e18e3cd 407
+  s_815548e897ba93::t_04bafc187fb827 377
+  s_815548e897ba93::t_74a808dea1998a 61
+  s_815548e897ba93::t_9262cbb5261f42 69
+  s_815548e897ba93::t_f2a22ba0f3804b 273
+  s_815548e897ba93::t_b2e0cdb5d334a2 351
+  s_815548e897ba93::t_4a3261d912c529 217
+  s_815548e897ba93::t_4dd496c7469e71 155
+  s_815548e897ba93::t_f1abeaaec146aa 89
+  s_815548e897ba93::t_70d4a08d53a68c 457
+  s_815548e897ba93::t_8cfa3c31bf5ce7 59
+  s_815548e897ba93::t_46b2dec5fccce4 383
+  s_815548e897ba93::t_f7e27967d93f2f 1-10,12-27,29-44,46-50,52-58,60,62-68,70-88,90-106,108-124,126,128-133,135-142,144-154,156-160,162-180,182-184,186-198,200-202,204-216,218-234,236-254,256-272,274-276,278-290,292-308,310-326,328-339,341-346,348-350,352-364,366-368,370-376,378-382,384-406,408-453,456,458-481
+  s_815548e897ba93::t_8ce9d2dc3ff8c7 185
+  s_815548e897ba93::t_8d9b72487cf6ff 340
+  s_815548e897ba93::t_c5700e82f25cfd 107
+  s_815548e897ba93::t_4be3c2851b5709 143
+  s_815548e897ba93::t_3b1dcab4f1b395 134
+  s_815548e897ba93::t_34bf6901acd514 125
+  s_815548e897ba93::t_207698198299d6 309
+  s_815548e897ba93::t_875e2e9eb5556e 255
+  s_815548e897ba93::t_0011ee989b8f1b 347
+  s_815548e897ba93::t_c130d219032478 365
+  s_815548e897ba93::t_74cbcc7733d26f 291
+  s_815548e897ba93::t_a72dcf1ca593de 369
+frontend/remix/summary.md
+  s_ccd14601f5fbdb::t_10e1e97ab65fb9 61
+rocketmq/interview-high-frequency.md
+  s_924d51cc7f265e::t_d0cb13eac0b48c 11-15,17-28
+  s_924d51cc7f265e::t_0d377e7b5f0040 307
+  s_924d51cc7f265e::t_068e3e053b4605 113
+  s_924d51cc7f265e::t_6498467d59b243 1-2,4-10,29-112,114-119,121-150,152-272,274-306,308-332,334-343,346-349,351-381,383-386,388-393
+  s_924d51cc7f265e::t_31673b431d4581 16
+  s_924d51cc7f265e::t_514cf7c3930b5b 151
+  s_924d51cc7f265e::t_08263e2a46121c 382
+  s_924d51cc7f265e::t_563a20111183ae 120
+  s_9baef97254e8cc::t_f1ea41f1170634 344-345
+  s_924d51cc7f265e::t_00ed08412af622 387
+design-patterns/interview-high-frequency.md
+  s_220b4fe0eb33cc::t_e019a5de1bf9f5 26,74,209,275,286,303-304,307,320,322
+  s_220b4fe0eb33cc::t_2f0f1bc0ca945a 1-25,27-73,75-93,95-106,108-182,184-208,210-211,213-274,276-285,287-302,305-306,308-319,321,323-423,425-433
+  s_220b4fe0eb33cc::t_9367833d6c03d6 183
+  s_851b71a2ac1f9b::t_fe3df4fad7982a 94,107,212,424
+backend/java/spring/summary.md
+  s_ff6cc6b60eb2ed::t_0b05cf3050ebef 60
+backend/java/concurrency/interview-high-frequency.md
+  s_52d8c0e76c5ee7::t_381326bd31b75a 1-11,13-50,52,54-55,60-61,63-171,173-333,335-361,363-369,371-385,387-397,403-417
+  s_52d8c0e76c5ee7::t_92d7852f480abd 334,362,370,386,398-402
+  s_52d8c0e76c5ee7::t_2965d3657b1c96 12
+  s_52d8c0e76c5ee7::t_750d33eb537d2e 62,172
+  s_f98c6e56f73ae9::t_3b01be1a219bf2 51,53,56-59
+mysql/interview-high-frequency.md
+  s_e23acf6ae5afcf::t_9a62cf734bb165 42
+  s_e23acf6ae5afcf::t_b098ec37ea08ba 175,274,330,353
+  s_e23acf6ae5afcf::t_4bca6fffb197b8 3,43,58,270
+  s_52d8c0e76c5ee7::t_eaaf6141c3c967 261
+  s_e23acf6ae5afcf::t_412f5b1e5ce743 397
+  s_e23acf6ae5afcf::t_7caaed7f1a29dc 1-2,4-41,44-57,59-174,176-260,262-269,271-273,275-329,331-352,354-396,398-412
+backend/java/mybatis/summary.md
+  s_c885bb8e6b413f::t_706210e576e3ba 63
+frontend/html/interview-high-frequency.md
+  s_542e13e8a0b720::t_fab9a7ba7c523d 337
+  s_f2691f65633856::t_878a1dc80eb581 194
+  s_5cc0424b399ae8::t_b067fe9b1a57c1 144
+  s_5cc0424b399ae8::t_d347a7120ab855 376
+  s_5cc0424b399ae8::t_f1211882a4fa68 210
+  s_5cc0424b399ae8::t_885a450dfd0421 378
+  s_5cc0424b399ae8::t_30599cd3ff82b2 46
+  s_5cc0424b399ae8::t_3e8f9b0ba49266 1-39,41-45,47-60,63-77,79-93,95-111,113-127,129-143,145-159,161-172,174-177,179-193,195-209,211-227,229-243,245-306,308-316,318-328,331-336,338-346,348-352,354-361,363-365,374-375,377,379-395
+  s_5cc0424b399ae8::t_e487aead3d8138 61
+  s_5cc0424b399ae8::t_9486190f672078 173
+  s_5cc0424b399ae8::t_32a09114f03959 317
+  s_5cc0424b399ae8::t_20de6651af5bf4 330
+  s_b9ae71be2e5630::t_63fcb94c03539c 112
+  s_5cc0424b399ae8::t_78b6dbc4767ac4 228
+  s_5cc0424b399ae8::t_92da4bc7b1bdfd 347
+  s_5cc0424b399ae8::t_c68c9a3525a361 366-373
+  s_5cc0424b399ae8::t_b4ccf9e4d26291 160
+  s_5cc0424b399ae8::t_860d0d0f3b0928 128
+  s_5cc0424b399ae8::t_5d2d9a15330156 329
+  s_edf7653f16d996::t_e3baeabbf8bdb9 353
+  s_5cc0424b399ae8::t_4589a5237cdf2d 244
+  s_69937fbdbe3789::t_b45b4951677bd9 94
+  s_5cc0424b399ae8::t_8c1167afbbf300 178
+  s_5cc0424b399ae8::t_29d00611cc692c 40
+  s_5cc0424b399ae8::t_5a075f479e0e52 62
+  s_5cc0424b399ae8::t_322caad8a1b305 307
+  s_5cc0424b399ae8::t_5ba7b808a22a7f 78
+frontend/css/interview-high-frequency.md
+  s_542e13e8a0b720::t_d2079079eb8a5c 199
+  s_542e13e8a0b720::t_c08f6944bb2262 21
+  s_542e13e8a0b720::t_766fb15c399112 299-300
+  s_542e13e8a0b720::t_0d3f9879a0fbd5 345,353
+  s_542e13e8a0b720::t_34574db1e5839d 34
+  s_542e13e8a0b720::t_4cf42d238c2886 369
+  s_542e13e8a0b720::t_1f65330321df45 49
+  s_542e13e8a0b720::t_655209645d4c49 65
+  s_542e13e8a0b720::t_62c59120461bbb 99
+  s_542e13e8a0b720::t_581db4167d91b2 183
+  s_542e13e8a0b720::t_9bd7a2352c6a03 167
+  s_542e13e8a0b720::t_035e69d3938546 238
+  s_542e13e8a0b720::t_25ee1358c22afe 324-336
+  s_542e13e8a0b720::t_360447c577d7c7 1-20,22-25,27-33,35-48,50-64,66-98,100-166,168-182,184-198,200-216,218-237,239-298,301-323,337-344,346-352,354-360,362-368,370-392
+  s_542e13e8a0b720::t_77ff0dabb89b45 26
+  s_542e13e8a0b720::t_e1a929c52e569f 217
+frontend/react/interview-high-frequency.md
+  s_b9ae71be2e5630::t_adbb72deb66dcf 113
+  s_b9ae71be2e5630::t_f2d50b947e95ab 1-2,4-112,114-117,119-443
+  s_b9ae71be2e5630::t_2bd1103cd9e1d2 3
+algorithms/interview-high-frequency.md
+  s_f2691f65633856::t_a473b2ebec6f9d 365,374
+  s_f2691f65633856::t_a4414e48f067f0 52
+  s_f2691f65633856::t_36ad767086559a 370
+  s_f2691f65633856::t_2ab186404bfae5 1-34,36,38-40,44-46,48-51,53-55,57-105,107-281,283-296,298-364,366-369,371-373,375-427
+  s_815548e897ba93::t_a7cff4689f3ebf 47
+  s_f2691f65633856::t_1e1a8c50efd50e 106
+  s_f2691f65633856::t_f8b2af09061867 282
+  s_f2691f65633856::t_70cd3e3d94dcb2 56
+  s_2075aadff8d1da::t_d73073366f6319 35,41-43
+elasticsearch/interview-high-frequency.md
+  s_bda8bedef9cbce::t_f0b5299517a025 98
+  s_c37eb7336ec03f::t_2f6edbb2958faa 49
+  s_bda8bedef9cbce::t_050a2030064673 351-352,364-365,374-375,382-383
+  s_bda8bedef9cbce::t_7126be6a3b293b 1-10,12,15-17,19,24,29-48,50-82,84-97,100-106,108-130,132-148,150-180,182-212,214-225,227-230,232-241,243-246,248-262,264-296,298-330,332-350,353-362,366-373,376-380,384-387,389-439
+  s_bda8bedef9cbce::t_2954bca388d596 14,28,107,226,242
+  s_bda8bedef9cbce::t_81cf8c1bafb731 11,13,18,20-23,25-27
+  s_bda8bedef9cbce::t_090946fcec29fd 231
+  s_bda8bedef9cbce::t_1ea4e631890c4d 247
+  s_bda8bedef9cbce::t_fa6ed2eefdbdc2 388
+  s_bda8bedef9cbce::t_2bf62619c01d74 181
+  s_bda8bedef9cbce::t_3b07603679458d 131
+  s_bda8bedef9cbce::t_bfea3717610d7e 149
+  s_bda8bedef9cbce::t_6456ab9b9b5494 263
+  s_bda8bedef9cbce::t_c2c2afe2e87222 83
+  s_bda8bedef9cbce::t_ef6674117cbf7b 331
+  s_bda8bedef9cbce::t_53ec0ce9eb539a 99
+  s_bda8bedef9cbce::t_271bce0ee040a8 297
+  s_bda8bedef9cbce::t_ac2ba76cb5c1ec 213
+kafka/summary.md
+  s_25513c65a20f88::t_db949a1fe236b6 62
+frontend/html/summary.md
+  s_5cc0424b399ae8::t_8e2d4e77bc2bbf 61
+backend/java/collections/interview-high-frequency.md
+  s_978c5e882c0626::t_8e587261947a2c 97
+  s_978c5e882c0626::t_05ed63eb07c5ce 1-96,98-359,361-456
+  s_978c5e882c0626::t_645e288d27c812 360
+ai-coding/summary.md
+  s_2075aadff8d1da::t_40930825c4235b 67
+frontend/nextjs/interview-high-frequency.md
+  s_edf7653f16d996::t_d9601abbc5cc7a 28
+  s_edf7653f16d996::t_d39bc0684463d1 267
+  s_edf7653f16d996::t_341047441b6ee8 23-24
+  s_e8d6ede564b02b::t_58fa1c609a1985 360
+  s_edf7653f16d996::t_71dac427933619 14-15
+  s_edf7653f16d996::t_cd5e201bf6129c 172
+  s_edf7653f16d996::t_07fb7a4a393c7f 137
+  s_edf7653f16d996::t_48b8173823066a 341
+  s_edf7653f16d996::t_d8d79c039d95dd 340
+  s_edf7653f16d996::t_de9b4b836ef379 284
+  s_edf7653f16d996::t_0cb9ab9d9fd1b2 422
+  s_edf7653f16d996::t_e4e8953a0b8395 193
+  s_edf7653f16d996::t_54bf6c82d57434 26
+  s_edf7653f16d996::t_fce71d54420925 39,47,57,65,77,85,95,103,113,121,133,141,151,159,171,179,189,197,209,217,227,235,247,255,265,273,283,291,303,311,321,329,339,347,357,365,412,419,426,433,440
+  s_edf7653f16d996::t_1f59b161040e64 248
+  s_edf7653f16d996::t_95fe142209ab4e 82
+  s_edf7653f16d996::t_ce6363af78e584 228
+  s_edf7653f16d996::t_0795cf39156be6 1-13,16-22,25,27,29-38,40-46,48-56,58-64,66-76,78-81,83-84,86-94,96-102,104-112,114-120,122-132,134-136,138-140,142-150,152-158,160-170,173-178,180-188,190-192,194-196,198-208,210-216,218-226,229-234,236-246,249-254,256-264,266,268-272,274-282,285-290,292-302,304-310,312-320,322-328,330-338,342-346,348-356,358,361-364,366-411,413-418,420-421,423-425,427-432,434-439,441-467
+rocketmq/summary.md
+  s_924d51cc7f265e::t_4eb64d52709f19 65
+frontend/javascript/summary.md
+  s_851b71a2ac1f9b::t_269b158c4a4ae0 63
+backend/java/jvm/summary.md
+  s_0489143eba607f::t_87f10a7c487a01 65
+system-design/interview-high-frequency.md
+  s_c37eb7336ec03f::t_72be32b07e6ba6 144
+  s_c37eb7336ec03f::t_faf3b3baffd74c 1-28,31-33,35-143,145-351,388-454,456-457,459-489
+  s_c37eb7336ec03f::t_33c04958b63795 352-387
+  s_c37eb7336ec03f::t_c777698e33642e 455
+  s_851b71a2ac1f9b::t_a09dace58203f0 34
+  s_c37eb7336ec03f::t_be46eaedfd8aec 29-30
+backend/java/dubbo/interview-high-frequency.md
+  s_85645019971eed::t_28e7011b36da8c 238
+  s_85645019971eed::t_12791b8fd28ce4 310
+  s_52d8c0e76c5ee7::t_06fc65d36c68ef 309
+  s_85645019971eed::t_6485214e8d92ba 108-109
+  s_85645019971eed::t_699532277a4500 399
+  s_85645019971eed::t_d8d8d976221761 311
+  s_85645019971eed::t_bb8a1c018ecc2e 27
+  s_85645019971eed::t_b3af5cc98b89ab 193
+  s_85645019971eed::t_6d00193edfce02 1-10,12-26,28-39,41-107,110-124,126,128-192,194-237,239-241,243-275,278-290,292-308,312-365,367-398,400-406
+  s_85645019971eed::t_1aee69af8b279e 125
+  s_85645019971eed::t_4bb4abdf1dbb67 291
+  s_85645019971eed::t_efc1d56581ac07 127
+  s_85645019971eed::t_b521f6a8a22953 366
+  s_85645019971eed::t_00a5a6b2802b5b 242
+frontend/javascript/interview-high-frequency.md
+  s_851b71a2ac1f9b::t_4f70681202f3bf 50
+  s_851b71a2ac1f9b::t_8a76fa8d0fef90 391-400
+  s_851b71a2ac1f9b::t_3380bacf310b4e 46,161,256,287
+  s_851b71a2ac1f9b::t_c90b8d367c2095 13
+  s_851b71a2ac1f9b::t_932e5f84499398 99-105,107-114
+  s_851b71a2ac1f9b::t_1fabe61d9d60d6 81
+  s_851b71a2ac1f9b::t_e9854a07014265 15
+  s_851b71a2ac1f9b::t_548addb67748db 17-27,30-31,117,132,147,163,180,195,210,225,242,258,273,289,306,322,338,353
+  s_851b71a2ac1f9b::t_57a744a02d392b 1-11,14,32-45,47-48,51-80,82-98,115-116,118-131,133-146,148-160,162,164-179,181-194,196-209,211-217,219-224,226-232,234-241,243-255,257,259-272,274-286,288,290-305,307-321,323-337,339-346,348-352,354-390,401-455
+  s_851b71a2ac1f9b::t_422341d16e18ff 16
+frontend/redux/summary.md
+  s_e8d6ede564b02b::t_b75cdd30e3a441 63
+ai-coding/interview-high-frequency.md
+  s_6318d905f2198a::t_a5e5a726ec5167 13
+  s_2075aadff8d1da::t_7aac94e7bc9dc5 1-12,14-23,26-137,139-224,226-239,241-303,305-334,336-372,374-408,410-414,416-420
+  s_2075aadff8d1da::t_ba34f7a86e4a10 225
+  s_2075aadff8d1da::t_d73073366f6319 25,138,304,335,373,409,415
+design-patterns/summary.md
+  s_220b4fe0eb33cc::t_84f6aea67602c9 62
+redis/summary.md
+  s_57d700b097b0f9::t_edf1797398b901 55
+elasticsearch/summary.md
+  s_bda8bedef9cbce::t_8d34e06f54efb8 88
+auth-and-security/interview-high-frequency.md
+  s_9baef97254e8cc::t_afb228a9c50da0 43,58,75,90,105,120,137,152,182,199,216,248,263,278,291,327,346,364,372
+  s_9baef97254e8cc::t_320d787b4893e7 164-165,167
+  s_9baef97254e8cc::t_444c0d57bae15e 1-42,44-57,59-74,76-89,91-104,106-119,121-136,138-151,153-163,166,168-181,183-194,196-198,200-215,217-229,231-247,249-262,264-277,279-290,292-326,328-345,347-363,365-371,373-402
+  s_9baef97254e8cc::t_cc96d182ef16cc 230
+operating-system/interview-high-frequency.md
+  s_6318d905f2198a::t_070fab6708f8d9 430
+  s_6318d905f2198a::t_c3585acfd803cf 350
+  s_6318d905f2198a::t_0327f63233194d 466
+  s_6318d905f2198a::t_08f7d2d65c4838 419
+  s_6318d905f2198a::t_755cc1689208b5 440
+  s_6318d905f2198a::t_9ef85a50978d3f 474
+  s_6318d905f2198a::t_bd6c85a1f8ac51 450
+  s_6318d905f2198a::t_c025a3df5e741d 1-13,15-22,31-51,53-69,71-87,89-105,107,109-125,127-143,145-161,163-179,181,184-199,201-217,219,221-237,239-255,273,277,279,300-313,315,317-331,333,335-349,351,353-367,369,371,373-387,389,391-405,407-418,420-429,431-439,441-449,451-457,459-465,467-473,475-481,483-497
+  s_6318d905f2198a::t_a5bbbca24350ba 14,23-30,70,88,106,108,126,144,162,180,182-183,200,218,220,256-272,274-276,278,280-292,294-299,314,316,332,334,352,368,370,372,388,390,406,482
+  s_6318d905f2198a::t_08c0d8448a5c8c 238
+  s_6318d905f2198a::t_ea1537f70e14eb 293
+  s_6318d905f2198a::t_c823633dfe8374 52
+  s_6318d905f2198a::t_d6f0c15b8917f3 458
+computer-fundamentals/summary.md
+  s_9c32151f911d85::t_90d5eef50c9164 58
+README.md
+  s_f98c6e56f73ae9::t_b63c428071827a 17,43,70,84,98,117,132,145,155,165,237,251,261,276,290,304,314,327,358
+  s_f98c6e56f73ae9::t_6ae53bba42b0dc 28,55,180,193,209,223,339,371,379,389
+rabbitmq/interview-high-frequency.md
+  s_b4e93c126ab2cf::t_f8d18ac77c0aa2 11,13,16,22-24,26
+  s_b4e93c126ab2cf::t_c379eb977ebd29 1-10,12,14-15,17-21,25,27-52,54-135,137-264,266-305,307-405,407-465,473-494
+  s_b4e93c126ab2cf::t_7796002e64474b 53
+  s_b4e93c126ab2cf::t_dba2c0f88231a4 136
+  s_b4e93c126ab2cf::t_e20172896d96f5 406
+  s_b4e93c126ab2cf::t_44625555e285cd 469
+  s_b4e93c126ab2cf::t_90229135599968 265
+  s_b4e93c126ab2cf::t_f7734706ba6b2e 306
+  s_b4e93c126ab2cf::t_afb4525576d34a 466-468,470-472
+backend/java/mybatis/interview-high-frequency.md
+  s_c885bb8e6b413f::t_e0fbaba725fe3c 46,51,271,278,344,349,381,389
+  s_c885bb8e6b413f::t_3fd3ec93f20e0f 1-32,34-39,41-45,47-50,52-96,100-130,132-142,144-160,162-214,216-239,241-254,256-269,272-277,279-303,305-343,345-348,350-380,382-388,391-414
+  s_c885bb8e6b413f::t_049b54b622fc6c 255
+  s_c885bb8e6b413f::t_dfc06af68d5876 215
+  s_c885bb8e6b413f::t_7f6ce2c7fbf115 390
+  s_0489143eba607f::t_21b1d1372d8059 33
+  s_c885bb8e6b413f::t_6b4bdd12ea0a80 40,131
+  s_c885bb8e6b413f::t_99fcf4d3bc4aba 97-99,143,161,240,270,304
+backend/java/jvm/interview-high-frequency.md
+  s_0489143eba607f::t_9c236c79272950 208
+  s_0489143eba607f::t_acbb88d1004196 260
+  s_0489143eba607f::t_0a404b69538764 384
+  s_0489143eba607f::t_9b785cc0e1b2dc 14,43,58,60,86,90,198,230,262,290,309,311,327,338,342,396
+  s_0489143eba607f::t_de873cca9a9fa0 24
+  s_0489143eba607f::t_36f3d818f80a9e 1-13,15-23,26-42,44-57,59,61-85,87-89,91-190,192-197,199-207,209-229,231-259,261,263-289,291-306,308,310,312-326,328-337,339-341,343-383,385-395,397-406,412-426
+  s_0489143eba607f::t_cc571ef4b7c424 191,407-411
+  s_0489143eba607f::t_d11a3446e5d41f 307
+redis/interview-high-frequency.md
+  s_57d700b097b0f9::t_658a20f367bb84 1-103,105-173,175-234,236-292,294-314,316-392,405-442,450-463,465-471
+  s_57d700b097b0f9::t_44aa107cdb4856 174
+  s_57d700b097b0f9::t_597dd5a763a9a6 315
+  s_57d700b097b0f9::t_ad66b9fdb6ccb4 235
+  s_57d700b097b0f9::t_f16184d80039cc 443-449
+  s_57d700b097b0f9::t_aa4ab8a3c70b4d 464
+  s_57d700b097b0f9::t_8bd493006e387e 393-404
+  s_57d700b097b0f9::t_31206329e478f5 104
+  s_57d700b097b0f9::t_fa41cc11d706f4 293
+kafka/interview-high-frequency.md
+  s_25513c65a20f88::t_0954f3892f88c8 139,167,184,198,259,324,373
+  s_25513c65a20f88::t_01f5cc02962de3 17,44,131,133,137,144,229,297,384
+  s_25513c65a20f88::t_ce8fc86901e646 1-2,4-16,18-43,45-74,76-130,132,134-136,138,140-143,145-166,168-183,185-197,199-228,230-258,260-280,282-296,298-323,325-335,337-354,356-372,374-383,385-430,432-449
+system-design/summary.md
+  s_c37eb7336ec03f::t_9199af9a86d1e3 77
+mysql/summary.md
+  s_e23acf6ae5afcf::t_e2168ba38ab802 70
+backend/java/dubbo/summary.md
+  s_85645019971eed::t_b4fc532521c1d9 85
+network/summary.md
+  s_815548e897ba93::t_119690a7666e2b 64
+frontend/react/summary.md
+  s_b9ae71be2e5630::t_6fd2b3da4ef326 65
+operating-system/summary.md
+  s_6318d905f2198a::t_8c16aece40ed8a 62
+backend/java/concurrency/summary.md
+  s_52d8c0e76c5ee7::t_fe917b9b52c440 66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "540f783a464998d6c168cb294f9aca1fb6d173e2",
+  "prompts": {},
+  "sessions": {
+    "s_0489143eba607f": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "b4a68040-d633-4ba6-b07e-a60fb9f9ceb9",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_2075aadff8d1da": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "c81955bc-bf3a-42b2-8ef4-3ecbae8cecb7",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_220b4fe0eb33cc": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "9ce8ec63-d380-4828-99fb-771b7ceafba1",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_25513c65a20f88": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "6f3d5ebd-a188-45ba-bf99-42d4b3b55f3e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_52d8c0e76c5ee7": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "0a6f6938-730b-49d7-b10d-7fbcb89bc0cb",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_542e13e8a0b720": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "9d6ec26f-c9d9-4901-b391-b207e4f35177",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_57d700b097b0f9": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "2e30362e-b706-45fe-affa-6e922d211945",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_5cc0424b399ae8": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "c20e0aa6-643b-4578-89ab-3ecb94ac167a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_6318d905f2198a": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "4b407187-0aa4-4670-94fa-03a3b0fa832f",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_658877eebc4c56": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "f5d11b4b-8058-48ed-b016-891dce768c09",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_69937fbdbe3789": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "55d8b293-9359-4b2c-ab64-565223406ea8",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_815548e897ba93": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "b002d69e-c2a5-48cf-a6c6-429eb27d2bf9",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_851b71a2ac1f9b": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "39d33faf-1772-4e58-86ec-a31a51299c18",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_85645019971eed": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "6f8f2878-64c1-41e7-b109-9cab3aa4652b",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_924d51cc7f265e": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "d751f3e0-c5fb-4532-bfd7-5e63b4482500",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_978c5e882c0626": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "88ccb940-42e1-499e-aa2b-68d6421fba25",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_9baef97254e8cc": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "14691973-4de7-4a4d-ae73-cfee6007cc9c",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_9c32151f911d85": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "0fddbd4a-9e22-4056-8b6a-3f55125ea4f2",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_b4e93c126ab2cf": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "2921933e-601e-48fd-8b89-539350821a7e",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_b9ae71be2e5630": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "f62014c0-6982-4abe-aa52-a988722fe555",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_bda8bedef9cbce": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "b9e39051-3c3e-4490-914c-531ff379daf7",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_c37eb7336ec03f": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "7cd096e0-a344-4b35-ae82-e5fcfe6a4d65",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_c885bb8e6b413f": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "e45c5956-bd50-48d8-a233-199d33ba6ef0",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_ccd14601f5fbdb": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "68dd451d-4ebb-49ee-91bc-2a72e73723d8",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_e23acf6ae5afcf": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "74140c10-1603-4998-b3d0-0e6692253c1a",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_e8d6ede564b02b": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "9955493f-818a-4140-a47a-2b82f97b3d49",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_edf7653f16d996": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "b3058aa2-e446-49de-a72e-d3fe3f518391",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_f2691f65633856": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "7567d2fa-fa74-4ed7-9209-1ba3980c1949",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_f98c6e56f73ae9": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-277e49ac-ef26-47c6-b9af-5f0419d4ae8c",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    },
+    "s_ff6cc6b60eb2ed": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "30ab0e03-8543-4a50-9adb-2e615ccc171c",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "y.rong <yu.yu.rong@qq.com>"
+    }
+  }
+}
